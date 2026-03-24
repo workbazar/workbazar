@@ -1,0 +1,13 @@
+{
+  "name": "workbazar",
+  "version": "1.0.0",
+  "description": "Work Bazar | काम बाज़ार - India's Skill Marketplace",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "start-backend": "cd backend && npm run dev",
+    "start-frontend": "cd frontend && npm start",
+    "setup": "npm run install-all"
+  },
+  "keywords": ["work", "bazar", "kaam", "skill", "marketplace", "india"],
+  "license": "MIT"
+}
